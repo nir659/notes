@@ -1,6 +1,6 @@
 ---
-title: TERFs aren't radical
-slug: terfs-arent-radical
+title: Becoming is not imitation
+slug: becoming-is-not-imitation
 type: rant
 status: draft
 date: 2026-08-13
@@ -13,7 +13,7 @@ summary: Wrote at 3am, take with a grain of salt.
 draft: true
 ---
 
-# TERFs aren't radical
+# Becoming is not imitation
 
 > Wrote at 3am, take with a grain of salt.
 
