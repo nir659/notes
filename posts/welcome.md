@@ -46,12 +46,6 @@ The verification model for this repository is note-level rather than homepage-le
 - individual notes should carry their own commands, evidence, or architectural proof
 - the repository should remain readable as plain markdown without vault-specific dependencies
 
-## Failure Modes Worth Caring About
-
-- turning the repo back into a generic note dump instead of an infrastructure lab
-- publishing notes without evidence, validation steps, or explicit uncertainty
-- reintroducing Obsidian-only structure into the public-facing content
-
 ## References
 
 - Start with the incident, lab, or setup notes relevant to the system you care about.
