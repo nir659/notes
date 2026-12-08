@@ -2,7 +2,7 @@
 title: "Everything but the radiator: cooling Rubin on AI1"
 slug: ai1-cooling-chain-half-a-rubin
 type: research
-status: draft
+status: published
 date: 2026-12-08
 updated: 2026-12-08
 tags:
