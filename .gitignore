@@ -11,6 +11,11 @@
 !/posts/
 !/posts/**/
 !/posts/**/*.md
+!/posts/**/*.png
+!/posts/**/*.jpg
+!/posts/**/*.jpeg
+!/posts/**/*.gif
+!/posts/**/*.webp
 
 # Keep local-only content out of the repo publish path.
 /posts/.archive/

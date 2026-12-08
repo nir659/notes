@@ -27,7 +27,7 @@ jobs:
           path: site
           token: ${{ secrets.PUSH_TOKEN }}
 
-      - name: Sync posts/ -> site/app/posts/
+      - name: Sync posts/ and their images -> site/app/posts/
         run: |
           set -euo pipefail
 
@@ -39,6 +39,11 @@ jobs:
             --exclude "/templates/" \
             --include "*/" \
             --include "*.md" \
+            --include "*.png" \
+            --include "*.jpg" \
+            --include "*.jpeg" \
+            --include "*.gif" \
+            --include "*.webp" \
             --exclude "*" \
             "posts/" \
             "site/app/posts/"
